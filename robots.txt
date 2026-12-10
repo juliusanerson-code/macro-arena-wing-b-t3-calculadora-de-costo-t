@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-b-t3-calculadora-de-costo-t.pages.dev/sitemap.xml
